@@ -1,0 +1,32 @@
+# 智谱AI SDK - 大模型调用
+zhipuai>=2.0.0
+
+# HTTP 请求库 - arXiv API 和 Semantic Scholar API 调用
+requests>=2.31.0
+
+# XML 解析 - arXiv Atom 接口响应解析（Python 标准库，无需安装）
+# xml.etree.ElementTree
+
+# 正则表达式（Python 标准库，无需安装）
+# re
+
+# JSON 处理（Python 标准库，无需安装）
+# json
+
+# 时间处理（Python 标准库，无需安装）
+# time
+
+# 日期时间处理（Python 标准库，无需安装）
+# datetime
+
+# 路径处理（Python 标准库，无需安装）
+# pathlib
+
+# 类型注解（Python 标准库，无需安装）
+# typing
+
+# 命令行参数解析（Python 标准库，无需安装）
+# argparse
+
+# 系统相关（Python 标准库，无需安装）
+# sys
